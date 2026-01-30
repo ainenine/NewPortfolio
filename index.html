@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio - Niño James Santiago</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>@view-transition { navigation: auto; }</style>
+</head>
+<body class="h-full bg-theme-primary text-theme-primary transition-colors duration-500">
+  <div id="app-wrapper" class="h-full w-full overflow-auto relative">
+    <!-- Background Particles -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+      <div class="static-gradient"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-theme-primary/80 backdrop-blur-lg border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <img src="/images/njs.png" alt="NJS Logo" class="w-10 h-10"/>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#about" class="nav-link text-sm font-medium opacity-70 hover:opacity-100 transition-opacity">About</a>
+          <a href="#skills" class="nav-link text-sm font-medium opacity-70 hover:opacity-100 transition-opacity">Skills</a>
+          <a href="#projects" class="nav-link text-sm font-medium opacity-70 hover:opacity-100 transition-opacity">Projects</a>
+          <a href="#certifications" class="nav-link text-sm font-medium opacity-70 hover:opacity-100 transition-opacity">Certifications</a>
+        </div>
+        <div class="flex items-center gap-4">
+          <!-- Dark Mode Toggle -->
+          <button id="theme-toggle" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/10 transition-colors" aria-label="Toggle dark mode">
+            <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg id="moon-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+          <button id="contact-btn" class="bg-theme-accent text-white px-5 py-2 rounded-full text-sm font-medium hover:opacity-90 transition-opacity">
+            Get in Touch
+          </button>
+        </div>
+      </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20">
+      <div class="max-w-4xl text-center section-reveal">
+        <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">Niño James Santiago</h1>
+        <p class="text-2xl md:text-3xl opacity-60 mb-4 font-light"><span id="hero-title" class="typing-text"></span></p>
+        <p class="text-lg opacity-50 max-w-2xl mx-auto mb-10">I like building web apps that solve real problems and don't fight the user.</p>
+        <div class="flex items-center justify-center gap-4">
+          <a href="#projects" class="bg-theme-accent text-white px-8 py-3 rounded-full font-medium hover:opacity-90 transition-opacity">
+            View Projects
+          </a>
+          <a href="#about" class="border border-current px-8 py-3 rounded-full font-medium opacity-70 hover:opacity-100 transition-opacity">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div class="section-reveal">
+            <p class="text-theme-accent font-medium mb-4 tracking-wider uppercase text-sm">About Me</p>
+            <h2 class="font-display text-4xl md:text-5xl font-bold mb-8">Passionate about building things for the web</h2>
+            <p class="text-lg opacity-70 leading-relaxed mb-6">
+              I'm a passionate full-stack developer with 2+ years of experience building web applications and automations. I specialize in the PERN stack and Laravel (PHP), and I enjoy using AI to create tools that simplify workflows and make everyday tasks easier.
+            </p>
+            <p class="text-lg opacity-70 leading-relaxed">
+              When I'm not coding, I'm usually exploring new technologies, building side projects, or sharing knowledge with the developer community.
+            </p>
+          </div>
+          <div class="relative">
+            <div class="bg-theme-secondary rounded-3xl p-8 card-hover shadow-xl">
+              <div class="grid grid-cols-2 gap-6">
+                <div class="text-center p-4">
+                  <p class="font-display text-4xl font-bold text-theme-accent">2+</p>
+                  <p class="text-sm opacity-60 mt-2">Years Experience</p>
+                </div>
+                <div class="text-center p-4">
+                  <p class="font-display text-4xl font-bold text-theme-accent">5+</p>
+                  <p class="text-sm opacity-60 mt-2">Projects Completed</p>
+                </div>
+                <div class="text-center p-4">
+                  <p class="font-display text-4xl font-bold text-theme-accent">5000+</p>
+                  <p class="text-sm opacity-60 mt-2">Code Commits</p>
+                </div>
+                <div class="text-center p-4">
+                  <p class="font-display text-4xl font-bold text-theme-accent">7+</p>
+                  <p class="text-sm opacity-60 mt-2">Certifications</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Core Skills Section -->
+    <section id="skills" class="py-24 px-6 bg-theme-secondary/50">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 section-reveal">
+          <p class="text-theme-accent font-medium mb-4 tracking-wider uppercase text-sm">Expertise</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">Core Skills</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="space-y-6">
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">React & Frontend</span>
+                <span class="text-theme-accent">95%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">Node.js & Backend</span>
+                <span class="text-theme-accent">90%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">Laravel / PHP</span>
+                <span class="text-theme-accent">88%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-6">
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">Database Design</span>
+                <span class="text-theme-accent">85%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">Automation Tools</span>
+                <span class="text-theme-accent">82%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 82%"></div>
+              </div>
+            </div>
+            <div class="bg-theme-secondary rounded-2xl p-6 card-hover">
+              <div class="flex justify-between mb-3">
+                <span class="font-medium">UI/UX Design</span>
+                <span class="text-theme-accent">75%</span>
+              </div>
+              <div class="h-2 bg-white/10 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-theme-accent rounded-full" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Technical Expertise Section -->
+    <section class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 section-reveal">
+          <p class="text-theme-accent font-medium mb-4 tracking-wider uppercase text-sm">What I Do</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">Technical Expertise</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-theme-secondary rounded-3xl p-8 card-hover text-center">
+            <div class="w-16 h-16 bg-theme-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <svg class="w-8 h-8 text-theme-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold mb-4">Frontend Development</h3>
+            <p class="opacity-60 text-sm leading-relaxed">React.js, JavaScript (ES6+), TypeScript, HTML5, CSS3</p>
+          </div>
+          <div class="bg-theme-secondary rounded-3xl p-8 card-hover text-center">
+            <div class="w-16 h-16 bg-theme-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <svg class="w-8 h-8 text-theme-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold mb-4">Backend Development</h3>
+            <p class="opacity-60 text-sm leading-relaxed">Laravel (PHP), Node.js, Express, RESTful APIs, MySQL, PostgreSQL</p>
+          </div>
+          <div class="bg-theme-secondary rounded-3xl p-8 card-hover text-center">
+            <div class="w-16 h-16 bg-theme-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <svg class="w-8 h-8 text-theme-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold mb-4">Automation & Tools</h3>
+            <p class="opacity-60 text-sm leading-relaxed">Selenium, Puppeteer, Git, GitHub, Bitbucket, Jira, Salesforce, Zapier</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Featured Projects Section -->
+    <section id="projects" class="py-24 px-6 bg-theme-secondary/50">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 section-reveal">
+          <p class="text-theme-accent font-medium mb-4 tracking-wider uppercase text-sm">Portfolio</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">Featured Projects</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          
+          <!-- Terra Education Project -->
+          <div class="bg-theme-secondary rounded-3xl overflow-hidden card-hover group">
+            <div class="aspect-video bg-white flex items-center justify-center p-8">
+              <img src="/images/SSB_LOGO.png" alt="Terra Education Logo" class="max-w-full max-h-full object-contain">
+            </div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 mb-4">
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">React.js</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Node.js</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">PostgreSQL</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold mb-3">Terra Education Platform</h3>
+              <p class="opacity-60 text-sm leading-relaxed mb-4">Full-stack development for Terra Education, serving thousands of students with experiential learning programs. Built with PERN stack and integrated Salesforce CRM.</p>
+              <a href="https://portal.terraed.com/" target="_blank" rel="noopener noreferrer" class="text-theme-accent text-sm font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                View Website
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Rock Church Project -->
+          <div class="bg-theme-secondary rounded-3xl overflow-hidden card-hover group">
+            <div class="aspect-video bg-white flex items-center justify-center p-8">
+              <img src="/images/rcp_logo.png" alt="Rock Church Logo" class="max-w-full max-h-full object-contain">
+            </div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 mb-4">
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Laravel</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">PHP</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">MySQL</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold mb-3">Rock Church Website</h3>
+              <p class="opacity-60 text-sm leading-relaxed mb-4">Full-stack development for Rock Church megachurch platform serving thousands with online services, event management, and community engagement features.</p>
+              <a href="https://www.sdrock.com" target="_blank" rel="noopener noreferrer" class="text-theme-accent text-sm font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                View Website
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Business Search Automation -->
+          <div class="bg-theme-secondary rounded-3xl overflow-hidden card-hover group">
+            <div class="aspect-video bg-black flex items-center justify-center p-8">
+              <img src="/images/automation.png" alt="Automation Icon" class="max-w-full max-h-full object-contain">
+            </div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 mb-4">
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Node.js</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Puppeteer</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">REST API</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold mb-3">Business Search Automation</h3>
+              <p class="opacity-60 text-sm leading-relaxed mb-4">Web scraping automation tool with automatic pagination handling, saving results to JSON and CSV formats.</p>
+              <a href="https://github.com/ainenine/Automation" target="_blank" rel="noopener noreferrer" class="text-theme-accent text-sm font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                View on GitHub
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Kajabi Automation -->
+          <div class="bg-theme-secondary rounded-3xl overflow-hidden card-hover group">
+            <div class="aspect-video bg-black flex items-center justify-center p-8">
+              <img src="/images/kajabi-symbol.png" alt="Kajabi Logo" class="max-w-full max-h-full object-contain">
+            </div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 mb-4">
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Puppeteer</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">Gmail API</span>
+                <span class="text-xs px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full">OAuth2</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold mb-3">Kajabi Automation Suite</h3>
+              <p class="opacity-60 text-sm leading-relaxed mb-4">Comprehensive automation for Kajabi authentication token management and automated contact data exports with Gmail API integration.</p>
+              <a href="https://github.com/ainenine/AutomationKajabi" target="_blank" rel="noopener noreferrer" class="text-theme-accent text-sm font-medium inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                View on GitHub
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 section-reveal">
+          <p class="text-theme-accent font-medium mb-4 tracking-wider uppercase text-sm">Credentials</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">Certifications & Training</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">D</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">Website Development</h3>
+              <p class="text-sm opacity-60">DICT</p>
+            </div>
+          </div>
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-red-400 to-red-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">D</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">Cyber Security</h3>
+              <p class="text-sm opacity-60">DICT</p>
+            </div>
+          </div>
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">D</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">NoSQL Database</h3>
+              <p class="text-sm opacity-60">Data Stax</p>
+            </div>
+          </div>
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">I</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">Industrial Technology</h3>
+              <p class="text-sm opacity-60">ICPEP</p>
+            </div>
+          </div>
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-orange-400 to-orange-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">C</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">Cyber Security Skills</h3>
+              <p class="text-sm opacity-60">CompTIA</p>
+            </div>
+          </div>
+          
+          <div class="bg-theme-secondary rounded-2xl p-6 card-hover flex items-start gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-lg">S</span>
+            </div>
+            <div>
+              <h3 class="font-bold mb-1">Machine Learning</h3>
+              <p class="text-sm opacity-60">STI College</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/10">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <p class="text-sm opacity-50">© 2026 Niño James Santiago. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="https://github.com/ainenine" target="_blank" rel="noopener noreferrer" class="opacity-50 hover:opacity-100 transition-opacity">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/niño-james-santiago-642a9b245/" target="_blank" rel="noopener noreferrer" class="opacity-50 hover:opacity-100 transition-opacity">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+            </svg>
+          </a>
+          <a href="mailto:santiagonino27@gmail.com" class="opacity-50 hover:opacity-100 transition-opacity">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden">
+      <div class="modal-backdrop absolute inset-0 bg-black/60 backdrop-blur-sm" id="modal-backdrop"></div>
+      <div class="absolute inset-0 flex items-center justify-center p-6 pointer-events-none">
+        <div class="modal-content bg-theme-secondary rounded-3xl p-8 max-w-md w-full pointer-events-auto relative">
+          <button id="close-modal" class="absolute top-4 right-4 w-10 h-10 rounded-full hover:bg-white/10 flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+          <div class="text-center mb-8">
+            <h3 class="font-display text-2xl font-bold mb-2">Get in Touch</h3>
+            <p class="opacity-60 text-sm">I'm always open to new opportunities and collaborations</p>
+          </div>
+          <div class="space-y-4">
+            
+            <a href="https://github.com/ainenine" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 bg-white/5 rounded-2xl hover:bg-white/10 transition-colors group">
+              <div class="w-12 h-12 bg-[#333] rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <p class="font-medium">GitHub</p>
+                <p class="text-sm opacity-60">View my repositories</p>
+              </div>
+              <svg class="w-5 h-5 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            
+            <a href="https://www.linkedin.com/in/niño-james-santiago-642a9b245/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 bg-white/5 rounded-2xl hover:bg-white/10 transition-colors group">
+              <div class="w-12 h-12 bg-[#0077B5] rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <p class="font-medium">LinkedIn</p>
+                <p class="text-sm opacity-60">Connect with me</p>
+              </div>
+              <svg class="w-5 h-5 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            
+            <a href="mailto:santiagonino27@gmail.com" class="flex items-center gap-4 p-4 bg-white/5 rounded-2xl hover:bg-white/10 transition-colors group">
+              <div class="w-12 h-12 bg-theme-accent rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <p class="font-medium">Email</p>
+                <p class="text-sm opacity-60">santiagonino27@gmail.com</p>
+              </div>
+              <svg class="w-5 h-5 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            
+            <a href="https://drive.google.com/uc?export=download&id=1MJsiUAmmBRd2kwUzXAUpVdL3Ew6f_iBu" target="_blank" class="w-full flex items-center gap-4 p-4 bg-theme-accent rounded-2xl hover:opacity-90 transition-opacity group text-white">
+              <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <div class="flex-1 text-left">
+                <p class="font-medium">Download Resume</p>
+                <p class="text-sm opacity-80">Get my full CV</p>
+              </div>
+              <svg class="w-5 h-5 opacity-70 group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
